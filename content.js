@@ -253,6 +253,7 @@ const CONTENT = {
       { src: 'photos/teacher-book-club/session-2-sep-2026.jpg', caption: 'Session 2 · 25 Sept', alt: 'Poster for the Teacher Book Club’s second session, discussing two short stories by Banu Mushtaq, “Heart Lamp” and “Red Lungi,” Friday 25 September, 6:00–7:30 PM, on Google Classroom' },
       { src: 'photos/teacher-book-club/session-3-oct-2026.png', caption: 'Session 3 · 30 Oct', alt: 'Poster for the Teacher Book Club’s third session, discussing Yesteryear by Caro Claire Burke, Friday 30 October, 6:00–7:30 PM, on Google Classroom' },
       { src: 'photos/teacher-book-club/session-4-nov-2026.png', caption: 'Session 4 · 24 Nov', alt: 'Poster for the Teacher Book Club’s fourth session, discussing two short stories: Margaret Atwood’s “Stone Mattress” and Roald Dahl’s “Lamb to the Slaughter,” Tuesday 24 November, 6:00–7:30 PM, on Google Classroom' },
+      { src: 'photos/teacher-book-club/session-5-dec-2026.jpg', caption: 'Session 5 · 14 Dec', alt: 'Poster for the Teacher Book Club’s fifth session, a poetry circle: bring a happy, joyful or hopeful poem to share, Monday 14 December, 6:00–7:30 PM, on Google Meet' },
     ],
   },
 
