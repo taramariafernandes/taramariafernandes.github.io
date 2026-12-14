@@ -254,6 +254,7 @@ const CONTENT = {
       { src: 'photos/teacher-book-club/session-3-oct-2026.png', caption: 'Session 3 · 30 Oct', alt: 'Poster for the Teacher Book Club’s third session, discussing Yesteryear by Caro Claire Burke, Friday 30 October, 6:00–7:30 PM, on Google Classroom' },
       { src: 'photos/teacher-book-club/session-4-nov-2026.png', caption: 'Session 4 · 24 Nov', alt: 'Poster for the Teacher Book Club’s fourth session, discussing two short stories: Margaret Atwood’s “Stone Mattress” and Roald Dahl’s “Lamb to the Slaughter,” Tuesday 24 November, 6:00–7:30 PM, on Google Classroom' },
       { src: 'photos/teacher-book-club/session-5-dec-2026.jpg', caption: 'Session 5 · 14 Dec', alt: 'Poster for the Teacher Book Club’s fifth session, a poetry circle: bring a happy, joyful or hopeful poem to share, Monday 14 December, 6:00–7:30 PM, on Google Meet' },
+      { src: 'photos/teacher-book-club/session-6-jan-2027.jpg', caption: 'Session 6 · January', alt: 'Poster for the Teacher Book Club’s sixth session, discussing Ghachar Ghochar, a novella by Vivek Shanbhag, meeting in person in the second week of January, time to be decided' },
     ],
   },
 
