@@ -71,6 +71,12 @@ const CONTENT = {
   // ════════════════════════════════════════════════════════════
   events: [
     {
+      meta:  'Book Club · 27 Jan 2027 · Tara’s Apt',
+      title: '<em>Whistler</em> by Ann Patchett',
+      desc:  'Our Book Club’s 37th session. Wednesday, 27 January, 7–9 PM, at my apartment (near Fort Greene Park, Brooklyn). Ask me if you’d like a hard copy of the book.',
+      poster: { src: 'photos/events/january-2027-whistler.jpg', alt: 'Poster for the Book Club’s January 2027 session discussing Whistler, a novel by Ann Patchett, Wednesday 27 January, 7–9 PM, at Tara’s apartment near Fort Greene Park, Brooklyn' },
+    },
+    {
       meta:  'Reading Group · 3 Mar 2027 · The Center for Fiction',
       title: 'In Short: Salman Rushdie’s “The Disappeared”',
       desc:  'A one-session reading group I’m leading at The Center for Fiction, in person, on Salman Rushdie’s short story “The Disappeared.” Wednesday, 3 March, 6–7:30 PM.',
