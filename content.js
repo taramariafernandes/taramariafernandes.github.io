@@ -43,9 +43,11 @@ const CONTENT = {
   // ════════════════════════════════════════════════════════════
   //  HONOURS & AWARDS
   //  To add an award: copy one block and fill in your details.
-  //  Fields: year, award, detail (the smaller line beneath; optional)
+  //  Fields: year, award, detail (the smaller line beneath; optional),
+  //          photo (optional small thumbnail that opens full size: { src, alt })
   // ════════════════════════════════════════════════════════════
   honours: [
+    { year: '2026', award: 'Aditi Alumni Award: Spirit of Aditi', detail: 'Aditi Alumni Association, Mallya Aditi International School · presented on Alumni Day, 12 December 2026', photo: { src: 'photos/awards/aditi-alumni-award-2026.jpg', alt: 'Silver plaque reading: Aditi Alumni Association is proud to honour Tara Maria Fernandes with the Aditi Alumni Award 2026, in recognition of their remarkable achievements and embodiment of the Spirit of Aditi, presented on Alumni Day, December 12, 2026, at Mallya Aditi International School' } },
     { year: '2025–27', award: 'The Gail and Garland Keithly (GGK) Educational Scholarship Award', detail: '2025–26 & 2026–27' },
     { year: '2023–25', award: 'PEO International Peace Scholar',            detail: '2023–24 & 2024–25' },
     { year: '2024',    award: 'Best Educational Enterprise Award',            detail: 'International House NYC, for the I-House Book Club' },

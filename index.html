@@ -252,6 +252,18 @@
     .edu-desc { line-height: 1.5; }
     .edu-desc strong { font-weight: 500; color: var(--ink); }
     .edu-desc span { color: var(--ink-soft); font-size: 0.82rem; }
+    .edu-thumb { float: right; margin: 0 0 0.3rem 0.8rem; }
+    .edu-thumb img {
+      display: block;
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid var(--sage-pale);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .edu-thumb:hover img { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.16); }
 
     /* ─── SECTION HEADINGS ─── */
     .section-heading {
@@ -872,7 +884,7 @@ honEl.innerHTML = '<div class="edu-label">Honours &amp; Awards</div>' +
   CONTENT.honours.map(h => `
     <div class="edu-item">
       <span class="edu-year">${h.year}</span>
-      <div class="edu-desc"><strong>${h.award}</strong>${h.detail ? `<br><span>${h.detail}</span>` : ''}</div>
+      <div class="edu-desc">${h.photo ? `<a class="edu-thumb" href="${h.photo.src}" target="_blank" rel="noopener"><img src="${h.photo.src}" alt="${h.photo.alt}" loading="lazy" /></a>` : ''}<strong>${h.award}</strong>${h.detail ? `<br><span>${h.detail}</span>` : ''}</div>
     </div>`).join('');
 
 /* ── Upcoming events & collaborations ── */
