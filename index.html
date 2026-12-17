@@ -118,6 +118,13 @@
       border-left-color: var(--gold);
     }
 
+    .sidebar-nav a.sub {
+      font-size: 0.78rem;
+      padding-left: 1.6rem;
+      padding-top: 0.25rem;
+      padding-bottom: 0.25rem;
+    }
+
     .sidebar-bottom {
       margin-top: auto;
     }
@@ -712,6 +719,8 @@
     <a href="#past-events" onclick="closeMobileNav()">Past Events</a>
     <a href="#research" onclick="closeMobileNav()">Research</a>
     <a href="#bookclub" onclick="closeMobileNav()">Book Clubs</a>
+    <a href="#teacher-bookclub" onclick="closeMobileNav()" style="padding-left:1rem;font-size:0.82rem">Aditi Teacher Book Club</a>
+    <a href="#ihouse-bookclub" onclick="closeMobileNav()" style="padding-left:1rem;font-size:0.82rem">I-House Book Club</a>
     <a href="#contact" onclick="closeMobileNav()">Contact</a>
   </nav>
 </div>
@@ -730,6 +739,8 @@
           <li><a href="#past-events">Past Events</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#bookclub">Book Clubs</a></li>
+          <li><a href="#teacher-bookclub" class="sub">Aditi Teacher Book Club</a></li>
+          <li><a href="#ihouse-bookclub" class="sub">I-House Book Club</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -1048,8 +1059,16 @@ function updateActiveNav() {
   });
   if (atBottom) current = sections[sections.length - 1].id;
 
+  let sub = null;
+  if (current === 'bookclub') {
+    document.querySelectorAll('.bookclub-strand[id]').forEach(el => {
+      if (el.getBoundingClientRect().top + scrollY <= scrollY + window.innerHeight * 0.35) sub = el.id;
+    });
+  }
+
   navLinks.forEach(a => {
-    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    const h = a.getAttribute('href');
+    a.classList.toggle('active', h === '#' + current || (sub !== null && h === '#' + sub));
   });
 }
 
