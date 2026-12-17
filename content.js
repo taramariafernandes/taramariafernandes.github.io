@@ -239,7 +239,7 @@ const CONTENT = {
 
   // The four summary numbers shown at the top:
   bookclubStats: {
-    sessions: 36,
+    sessions: 37,
     years:    '2.5+',
     authors:  '30+',
     forms:    6,
@@ -314,6 +314,7 @@ const CONTENT = {
     { n: 34, date: '22 Oct 2026', text: 'Yesteryear',                                                               author: 'Caro Claire Burke',             loc: "Nam's Apt (74th St)",  form: 'novel'   },
     { n: 35, date: '19 Nov 2026', text: 'The Vegetarian',                                                           author: 'Han Kang, translated by Deborah Smith', loc: "Josie & Vivien's Apt (113th St)", form: 'novel'   },
     { n: 36, date: '9 Dec 2026', text: 'The End of Everything',                                                    author: 'M. John Harrison',              loc: "Tara's Apt (E 63rd St)", form: 'novel'   },
+    { n: 37, date: '27 Jan 2027', text: 'Whistler',                                                                 author: 'Ann Patchett',                  loc: "Tara's Apt (Fort Greene)", form: 'novel'   },
   ],
 
 };
